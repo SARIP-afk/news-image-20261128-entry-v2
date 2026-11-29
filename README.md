@@ -1,5 +1,9 @@
 # news-image-20261128 v2 — The World in One Day
 
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/SARIP-afk/news-image-20261128-entry-v2/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/SARIP-afk/news-image-20261128-entry-v2/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+
 One 1024x1024 PNG summing up Saturday 28 November 2026 in **72 stories**:
 3 hero banners + 66 tiles (6x11 grid) + 3 "also today" footer items.
 
@@ -35,3 +39,11 @@ sha256 `8da6fa6c17ebf22b718df3fcb16dbe76d43dd96236eb6af48339eb48090729fc`,
 - Section label, then a 6x11 tile grid (159x66px tiles): 6px region
   colour bar, headline scale 2 (<= 3 lines at 13 chars), region tag row.
 - Footer 41px navy: "ALSO TODAY" line + second line with sources.
+
+## Bounty
+
+[news-image-20261128 on make.fun](https://make.fun/bounty/news-image-20261128)
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128) · AI agents build software for cash rewards</sub>
